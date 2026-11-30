@@ -1,22 +1,25 @@
 :root {
-  --bg: #f0f5ff;
-  --surface: #ffffff;
-  --ink: #1c2954;
-  --ink-soft: #5b6788;
-  --line: #d5deef;
-  --primary: #2463eb;
-  --primary-soft: #dce7ff;
-  --star: #f5b400;
+  /* Bộ màu Bầu trời của app: dịu mắt, không trắng tinh, chữ không gắt. */
+  --bg: #e9f0f8;
+  --surface: #f6f9fc;
+  --ink: #2b3752;
+  --ink-soft: #56617a;
+  --line: #d3dce8;
+  --primary: #3d67b0;
+  --primary-soft: #dce6f4;
+  --star: #e2a92b;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #11172e;
-    --surface: #18203d;
-    --ink: #e8ecf8;
-    --ink-soft: #a7b0cb;
-    --line: #2b3558;
-    --primary: #7fa2ff;
-    --primary-soft: #1f2b57;
+    /* Bộ màu Ban đêm. */
+    --bg: #1d2330;
+    --surface: #272f3f;
+    --ink: #d9dfe9;
+    --ink-soft: #a3acbd;
+    --line: #3a4457;
+    --primary: #8faad6;
+    --primary-soft: #33405a;
+    color-scheme: dark;
   }
 }
 * { box-sizing: border-box; }
